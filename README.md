@@ -51,28 +51,11 @@ Compile all `.cpp` files together with SFML libraries:
 g++ -std=c++11 Source.cpp Player.cpp Enemy.cpp Maze.cpp item.cpp inventory.cpp HP.cpp -o enchanted_labyrinth -lsfml-graphics -lsfml-window -lsfml-system
 ```
 
-### Alternative: Step-by-step compilation:
-
-To compile the main source file:
-```bash
-g++ -c Source.cpp
-```
-
-To link with SFML library:
-```bash
-g++ Source.o -o sfml-app -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
-```
-
 ## Running
 
-Using the Makefile build:
 ```bash
 ./enchanted_labyrinth
 ```
-
-Or if you used step-by-step compilation:
-```bash
-./sfml-app
 ```
 
 ## Controls
