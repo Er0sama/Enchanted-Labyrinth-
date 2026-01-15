@@ -8,7 +8,6 @@ Navigate through a dynamically generated maze, collect items, battle enemies, an
 - Procedurally generated mazes using recursive backtracking
 - AVL tree-based item and enemy management
 - Inventory system with consumable items
-- Real-time combat mechanics
 - Shortest path visualization using BFS
 
 ## Requirements
